@@ -1,1 +1,1 @@
-213
+There's a bunch of objects exposed to you, [these actually](https://github.com/SomeRandomNoobKekeke/JSForBarotrauma--DLC-testing-/blob/main/SharedProject/SharedSource/Exposed/EngineWrapper.Exposed.cs#L31-L54)
