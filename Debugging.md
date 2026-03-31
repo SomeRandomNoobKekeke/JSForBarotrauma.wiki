@@ -32,3 +32,5 @@ Don't press "Restart", it doens't rescans the scripts, and there's no way to det
 Instead type JS.Restart() in the debug console and press f5 again
 
 Don't press it too fast or it can get deadlocked and then it's gg
+
+Also not that server debug port is 9223, but i didn't try it, so it probably doesn't work
