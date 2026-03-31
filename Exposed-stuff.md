@@ -6,17 +6,4 @@ There's a bunch of objects exposed to you, [these actually](https://github.com/S
 - JSHook - wannabe LuaCs.Hook, it allows you to patch methods with harmony 
 - Console - exposes Log, Warning, Error methods that writes in both consoles at once
 - lib - mega object, contains all assemblies and types
-
-## JSHook 
-
-it exposes [prefix and postfix delegates](https://github.com/SomeRandomNoobKekeke/JSForBarotrauma--DLC-testing-/blob/main/SharedProject/SharedSource/JSHook.cs#L22-L23)
-
-[AddPrefix](https://github.com/SomeRandomNoobKekeke/JSForBarotrauma--DLC-testing-/blob/main/SharedProject/SharedSource/JSHook.cs#L66)
-and [AddPostfix](https://github.com/SomeRandomNoobKekeke/JSForBarotrauma--DLC-testing-/blob/main/SharedProject/SharedSource/JSHook.cs#L43) methods
-
-Get MethodBase of with reflection from lib and convert your funcs to delagates with host.del method
-
-At JS.Stop all hooks are cleared but you can do `RemovePrefix`, `RemovePostfix` and `RemoveAll` manually if you want
-
-
-
+- modlib - contains all c# mod assemblies, including JSForBarotrauma
