@@ -6,3 +6,6 @@ There's a bunch of objects exposed to you, [these actually](https://github.com/S
 - Console - exposes Log, Warning, Error methods that writes in both consoles at once
 - lib - mega object, contains all host assemblies and types
 - modlib - contains all c# mod assemblies, including JSForBarotrauma
+
+also there's 
+- GetMethod(path) - global func that gets MethodBase by string path, so `GetMethod("Barotrauma.GameMain.Update")` == `xHost.typeOf(lib.Barotrauma.GameMain).GetMethod("Update", lib.HarmonyLib.AccessTools.all)`, it can accept BindingFlags as second arg, but you can't combine them naturally in js, combinable flags is still wip
