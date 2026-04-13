@@ -1,4 +1,4 @@
-There's a bunch of objects exposed to you, [these actually](https://github.com/SomeRandomNoobKekeke/JSForBarotrauma--DLC-testing-/blob/main/SharedProject/SharedSource/Exposed/EngineWrapper.Exposed.cs#L31-L54)
+There's a bunch of objects exposed to you, [these actually](https://github.com/SomeRandomNoobKekeke/JSForBarotrauma/blob/LuatraumaVersion/CSharp/Shared/Exposed/EngineWrapper.Exposed.cs#L31-L68)
 
 - host, xHost - magic, utils objects for interacting with C# types and objects, they are key, xHost is just better version of host, read about them [here](https://clearscript.clearfoundry.net/Reference/html/Methods_T_Microsoft_ClearScript_HostFunctions.htm)
 - JS - exposes Methods for interacting with the engine
