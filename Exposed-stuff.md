@@ -4,5 +4,5 @@ There's a bunch of objects exposed to you, [these actually](https://github.com/S
 - JS - exposes Stop, Start, Restart methods for interacting with the engine, Engine itself and its Global object, and OnStop event that's raised before JS.Stop
 - JSHook - wannabe LuaCs.Hook, it allows you to patch methods with harmony 
 - Console - exposes Log, Warning, Error methods that writes in both consoles at once
-- lib - mega object, contains all assemblies and types
+- lib - mega object, contains all host assemblies and types
 - modlib - contains all c# mod assemblies, including JSForBarotrauma
