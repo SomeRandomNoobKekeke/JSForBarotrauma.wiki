@@ -3,4 +3,4 @@
 - js_stop - stops js engine
 - js_start - starts js engine
 
-REPL mode is dead for time being
+rund js command without args to enter/leave REPL mode
