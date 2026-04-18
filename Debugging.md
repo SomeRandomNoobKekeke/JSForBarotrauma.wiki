@@ -7,8 +7,8 @@ VSCode, VS and chrome dev tools can connect to it
 
 ## VSCode debugger
 
-The JS Debugger, all you need it this launch.json and to press f5
-```
+The JS Debugger, all you need is this launch.json and to press f5
+```json
 {
   // Use IntelliSense to learn about possible attributes.
   // Hover to view descriptions of existing attributes.
@@ -16,12 +16,20 @@ The JS Debugger, all you need it this launch.json and to press f5
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Attach to ClearScript V8 on port 9222",
+      "name": "Attach to Client ClearScript V8 on port 9222",
       "type": "node",
       "request": "attach",
       "protocol": "inspector",
       "address": "localhost",
       "port": 9222
+    },
+    {
+      "name": "Attach to Server ClearScript V8 on port 9223",
+      "type": "node",
+      "request": "attach",
+      "protocol": "inspector",
+      "address": "localhost",
+      "port": 9223
     }
   ]
 }
@@ -32,5 +40,3 @@ Don't press "Restart", it doens't rescans the scripts, and there's no way to det
 Instead type JS.Restart() in the debug console and press f5 again
 
 Don't press it too fast or it can get deadlocked and then it's gg
-
-Also note that server debug port is 9223, but i didn't try it, so it probably doesn't work
