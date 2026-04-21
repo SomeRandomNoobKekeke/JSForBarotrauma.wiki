@@ -1,4 +1,4 @@
-it exposes 3 delegates:
+it exposes 3 delegates (lol):
 
 ```c#
     public delegate void JSPostfix(object __instance, LilParamTable __args, FakeRefObject __result);
